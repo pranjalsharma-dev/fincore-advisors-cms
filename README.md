@@ -3,8 +3,8 @@
 
 A financial services website built with React and Vite, featuring an integrated admin dashboard, Google Sheets-based content management, Google authentication and serverless APIs.
 
-
 **Live Demo:** [fincore-advisors-cms.vercel.app](https://fincore-advisors-cms.vercel.app)
+
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -14,6 +14,7 @@ A financial services website built with React and Vite, featuring an integrated 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 
 ## About the Project
+
 
 FinCore Advisors is a full-stack web application designed for financial advisory and professional service businesses. The project combines a public-facing website with a content management system that allows administrators to update services, articles, website pages and business information without changing the source code.
 
