@@ -3,6 +3,8 @@
 
 A financial services website built with React and Vite, featuring an integrated admin dashboard, Google Sheets-based content management, Google authentication and serverless APIs.
 
+
+**Live Demo:** [fincore-advisors-cms.vercel.app](https://fincore-advisors-cms.vercel.app)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
